@@ -1,0 +1,9 @@
+
+{
+  "name": "MarketMind AI",
+  "description": "Next-Generation Generative Sales & Marketing Intelligence platform for sophisticated business analytics, predictive forecasting, and hyper-personalized campaign generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
